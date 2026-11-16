@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.4.5] SERVER - 2026-11-15
+
+- Lost Cities no longer builds stairs between streets on different levels. Only newly generated chunks change.
+- Updated Better Compatibility Checker, the server list version and the server icon to 2.4.5.
+
+## [2.4.5] CLIENT - 2026-11-15
+
+- Lost Cities no longer builds stairs between streets on different levels. Only newly generated chunks change.
+- Added Shaders Companion 0.9.3, which comes with ABZA Shader 1.0.30 (installed as "ABZA Shader") and lets it show what's off screen in water and glass reflections.
+- Removed the separate ABZA Shader 1.0.2 download and its custom settings, so the shader now comes from Shaders Companion with its default settings.
+- No shader pack is turned on by default. Pick one in the shader menu if you want it.
+- Updated the modpack manifest, Better Compatibility Checker, title screen and profile image to version 2.4.5.
+
 ## [2.2.4] SERVER - 2026-11-06
 
 - Rebalanced Improved Mobs: difficulty doesn't rise for the first 3 in-game days, mob weapons and armor unlock by difficulty instead of appearing at random from day 1, difficulty stops at 150, and health, damage, speed and other stat boosts have lower caps.

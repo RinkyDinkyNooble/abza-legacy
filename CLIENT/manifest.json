@@ -12,7 +12,7 @@
     "manifestType": "minecraftModpack",
     "manifestVersion": 1,
     "name": "Apocalypse Begins [LEGACY]",
-    "version": "2.2.4",
+    "version": "2.4.5",
     "author": "RinkyNooble",
     "overrides": "overrides",
     "files": [
@@ -519,12 +519,6 @@
             "fileID": 5101229,
             "required": true,
             "isLocked": true
-        },
-        {
-            "projectID": 1738158,
-            "fileID": 9279964,
-            "required": true,
-            "isLocked": false
         },
         {
             "projectID": 1232669,
@@ -1141,6 +1135,12 @@
         {
             "projectID": 974401,
             "fileID": 7594372,
+            "required": true,
+            "isLocked": true
+        },
+        {
+            "projectID": 1799525,
+            "fileID": 9639420,
             "required": true,
             "isLocked": true
         }
