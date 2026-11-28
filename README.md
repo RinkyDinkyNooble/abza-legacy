@@ -173,7 +173,7 @@ For additional performance gains, turn off minimap rendering in-game from being 
 
 ***
 
-<p align="center"><a href="https://wabbanode.com/affiliate/apocalypsebeginslegacy" rel="nofollow"><img src="https://github.com/RinkyDinkyNooble/abza-legacy/blob/main/images/Wabbanode_Banner_Legacy.png?raw=true" alt="Play Apocalypse Begins [Legacy] with your friends on Wabbanode"></a></p>
+<p align="center"><a href="https://wabbanode.com/affiliate/apocalypsebeginslegacy" rel="nofollow"><img src="https://github.com/RinkyDinkyNooble/abza-legacy/blob/main/images/Wabbanode_Banner_Legacy.webp?raw=true" alt="Play Apocalypse Begins [Legacy] with your friends on Wabbanode"></a></p>
 
 ***
 
